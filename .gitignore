@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local outputs and watch state
+out/
+tmp/
+test_out/
+trends.json
+trends.md
+new_trends.json
+new_trends.md
+state.json
+*.tmp
+*.log

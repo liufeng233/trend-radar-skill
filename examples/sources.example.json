@@ -1,0 +1,78 @@
+{
+  "rsshub_base": "https://rsshub.rssforever.com",
+  "timezone": "Asia/Shanghai",
+  "keywords": ["AI", "agent", "LLM", "开源"],
+  "exclude": [],
+  "only_keywords": false,
+  "defaults": {
+    "timeout": 15,
+    "max_items_per_source": 30,
+    "since_hours": 48
+  },
+  "sources": [
+    {
+      "id": "hn-top",
+      "name": "Hacker News Top",
+      "type": "hackernews",
+      "list": "topstories",
+      "limit": 25,
+      "weight": 1.2,
+      "tags": ["tech"]
+    },
+    {
+      "id": "hn-new",
+      "name": "Hacker News New",
+      "type": "hackernews",
+      "list": "newstories",
+      "limit": 20,
+      "weight": 1.0,
+      "tags": ["tech"]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "limit": 20,
+      "weight": 1.0,
+      "tags": ["ai", "research"]
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "type": "atom",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "limit": 15,
+      "weight": 1.0,
+      "tags": ["ai", "opensource"]
+    },
+    {
+      "id": "gh-trending",
+      "name": "GitHub Trending",
+      "type": "github_trending",
+      "language": "any",
+      "since": "daily",
+      "limit": 15,
+      "weight": 1.1,
+      "tags": ["github", "dev"]
+    },
+    {
+      "id": "rsshub-hn-best",
+      "name": "RSSHub · Hacker News Best",
+      "type": "rsshub",
+      "route": "/hackernews/best",
+      "limit": 15,
+      "weight": 1.0,
+      "tags": ["tech"]
+    },
+    {
+      "id": "rsshub-36kr",
+      "name": "RSSHub · 36氪快讯",
+      "type": "rsshub",
+      "route": "/36kr/newsflashes",
+      "limit": 15,
+      "weight": 1.0,
+      "tags": ["cn", "business"]
+    }
+  ]
+}
